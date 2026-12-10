@@ -59,6 +59,7 @@ const TOOLS = [
   { id: "packs-logos", name: "Niche Logo / Brand Template Pack", url: "https://packs-deploy.vercel.app/logos/", group: "products", desc: "8 SVG logo templates (coffee, fitness, bakery, tech, beauty, real estate, lawn, pets) — $12 Stripe checkout" },
   { id: "ipo-waiting-room", name: "The Waiting Room — IPO Desk", url: "https://ipo-waiting-room.vercel.app", group: "tools", desc: "Every S-1 on file with no pricing date — the IPO queue as a deli counter (471 waiting, median 398 days)" },
   { id: "upd-trigger-clock", name: "UPD Trigger Clock", url: "https://upd-trigger-clock.vercel.app/", group: "tools", desc: "UPD trigger-window countdown" },
+  { id: "profitclaw", name: "ProfitClaw Command Center", url: "https://profitclaw-dashboard.vercel.app", group: "products", desc: "Amazon FBA capital allocation & review queue (demo data)" },
 ];
 
 async function probe(url, timeoutMs = 10000) {
