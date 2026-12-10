@@ -24,6 +24,7 @@ const TOOLS = [
   { id: "trackmint", name: "TrackMint™", url: "https://trackmint-glow.vercel.app", group: "products", desc: "The AI Music Money System™ — turn AI-generated music into real income (8-part system)" },
   { id: "glasslayer", name: "GlassLayer", url: "https://glasslayer.vercel.app", group: "products", desc: "The Glass Skin Protocol — decode PDRN, fix your layering, build real glass skin" },
   { id: "amber-derm", name: "Amber Dermatology", url: "https://amber-dermatology.vercel.app", group: "sites", desc: "Client dermatology site — 32 pages (24 procedures), MedicalProcedure + reviewedBy schema" },
+  { id: "aurus-hair-salon", name: "Aurus Hair Salon", url: "https://aurus-hair-salon.vercel.app", group: "sites", desc: "Client hair salon — Fairfield, CT. Cutting/color/balayage/styling, 4 pages, HairSalon + FAQPage schema, OG card, sitemap." },
   { id: "georise", name: "GeoRise™ — The AI Search Visibility System", url: "https://georise.vercel.app", group: "products", desc: "Get cited by ChatGPT, Perplexity & AI Overviews — the 8-part AEO system" },
   { id: "jevline", name: "Jevline™ — The Typed Decision Playbook", url: "https://jevline.vercel.app", group: "products", desc: "The 8-part discipline for shipping TypeSafe Jev typed decisions you can calibrate, gate, and trust" },
   { id: "safegrid", name: "Safegrid™", url: "https://safegrid-glow.vercel.app", group: "products", desc: "The Agent Guardrail System — run autonomous AI agents without getting burned" },
